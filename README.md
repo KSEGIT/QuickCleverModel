@@ -212,6 +212,7 @@ On macOS, update by hand: `git pull` then `make restart`.
 - [docs/macos.md](docs/macos.md) — setup and day-to-day use on a Mac.
 - [docs/truenas.md](docs/truenas.md) — the opt-in TrueNAS 25.10 custom app, tested settings, and rollback.
 - [docs/releases/v1.2.0.md](docs/releases/v1.2.0.md) — proposed release notes and migration limits.
+- [docs/releases.md](docs/releases.md) — release PRs, credentials, and manual publication.
 - [docs/updating.md](docs/updating.md) — how updates and the weekly timer work.
 - [docs/codex.md](docs/codex.md) — using Codex CLI with this server as the model.
 - [docs/claude-code.md](docs/claude-code.md) — same for Claude Code, which also gets MCP.
